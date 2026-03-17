@@ -144,6 +144,6 @@ C) Other (please describe after [Answer]: tag below)
 - [x] Step 16b: Generate `aidlc-docs/inception/user-stories/stories.md` — DONE (28 stories)
 - [x] Step 17: Update aidlc-state.md and mark checkboxes
 - [x] Step 19: Log approval prompt in audit.md
-- [ ] Step 20: Present completion message — IN PROGRESS
-- [ ] Step 21: Wait for explicit approval of generated stories
-- [ ] Step 23: Mark User Stories stage complete in aidlc-state.md
+- [x] Step 20: Present completion message — DONE
+- [x] Step 21: Wait for explicit approval of generated stories — APPROVED
+- [x] Step 23: Mark User Stories stage complete in aidlc-state.md — DONE
