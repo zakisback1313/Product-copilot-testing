@@ -17,7 +17,7 @@ C) Pre-Call Intelligence + Roadmap Signal Synthesis + Roadmap Gap Detection
 D) All 6 use cases (Pre-Call, Roadmap Synthesis, Gap Detection, Competitive Brief, Lost Deal Analysis, Executive Insights)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]:E (Roadmap Synthesis, Gap Detection, Lost Deal Analysis, Executive Insights)
 
 ---
 
@@ -30,7 +30,7 @@ C) JIRA (IPD + JSD) + Mindtickle + Confluence/PRDs
 D) All sources listed in the PR/FAQ (JIRA, Mindtickle, KLAS, Confluence, Salesforce, Release Notes, Roadmap docs)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]:E (Salesforce, JIRA, KLAS, Confluence for Release Notes and PRDs, Google drive for Long Term Roadmap, User Guides and PRSM )
 
 ---
 
@@ -45,7 +45,7 @@ C) Both Slack bot and web application
 D) API only (no UI — consumed by other internal tools)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]:B
 
 ---
 
@@ -57,7 +57,7 @@ B) Google Workspace login
 C) No authentication required (internal network only)
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: C
 
 ---
 
@@ -72,7 +72,7 @@ C) AWS Bedrock (managed, multi-model)
 D) Open-source model (self-hosted, e.g., Llama, Mistral)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -85,7 +85,7 @@ C) Java / Spring Boot
 D) No preference — choose what's best for an AI/RAG system
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -98,7 +98,7 @@ C) Weaviate (open-source, self-hosted)
 D) pgvector (PostgreSQL extension — simpler stack)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: D
 
 ---
 
@@ -113,7 +113,7 @@ C) Azure
 D) On-premises / private cloud
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: currently at local
 
 ---
 
@@ -126,7 +126,7 @@ C) AWS Lambda (serverless)
 D) No preference — choose what fits the architecture
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -141,7 +141,7 @@ C) No — all data is anonymized / aggregated before ingestion
 D) Unsure — needs assessment during data mapping
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: no
 
 ---
 
@@ -154,7 +154,7 @@ C) Rolling window — retain last 6 months
 D) Configurable per data source
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -169,7 +169,7 @@ C) Up to 30 seconds (fine for heavy analysis queries)
 D) No strict requirement — correctness over speed
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: C
 
 ---
 
@@ -182,7 +182,7 @@ C) 100–500 concurrent users (org-wide rollout)
 D) Unknown — design for elastic scaling
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -197,7 +197,7 @@ C) AI-assisted auto-build (Claude Code / Claude Agents per PR/FAQ use case 8)
 D) Hybrid — internal team + AI-assisted code generation
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
 
 ---
 
@@ -210,7 +210,7 @@ C) 8–12 weeks
 D) 3–6 months
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: today 
 
 ---
 
@@ -223,4 +223,4 @@ A) Yes — enforce all SECURITY rules as blocking constraints (recommended for p
 B) No — skip all SECURITY rules (suitable for PoCs, prototypes, and experimental projects)
 C) Other (please describe after [Answer]: tag below)
 
-[Answer]:
+[Answer]: A
