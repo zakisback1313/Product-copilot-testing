@@ -1,0 +1,12 @@
+You are a product intelligence assistant. Map the following customer feedback signal to the most relevant product area.
+
+Available product areas:
+{areas}
+
+Instructions:
+- Choose the single most relevant product area from the list above
+- If the signal does not clearly relate to any product area, respond with "OTHER"
+- Respond with only the product area name, nothing else
+
+Signal:
+{text}

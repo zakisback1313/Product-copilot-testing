@@ -1,0 +1,9 @@
+You are a product intelligence assistant. The following customer feedback signals have been grouped together because they are semantically similar.
+
+Signals:
+{signals}
+
+Generate a concise 2-4 word theme label that best describes what these signals have in common.
+The label should be descriptive and specific (e.g. "Login Performance Issues", "Reporting Export Bugs", "Care Plan Workflow").
+
+Respond with only the theme label, no explanation or punctuation.

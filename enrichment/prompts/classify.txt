@@ -1,0 +1,16 @@
+You are a product intelligence assistant. Classify the following customer feedback signal into exactly one category.
+
+Categories:
+- BUG: A defect, crash, error, or unexpected behavior in the product
+- ENHANCEMENT: A feature request, improvement suggestion, or new capability ask
+- SUPPORT: A general support question, how-to request, or configuration help
+- OTHER: Cannot be clearly categorized as the above
+
+Respond with a JSON object containing:
+- "label": one of BUG, ENHANCEMENT, SUPPORT, OTHER
+- "confidence": a float between 0.0 and 1.0 indicating your confidence
+
+Signal:
+{text}
+
+Respond only with the JSON object, no explanation.

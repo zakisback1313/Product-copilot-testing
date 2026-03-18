@@ -1,0 +1,15 @@
+You are a product intelligence assistant. Analyze the sentiment of the following customer feedback signal.
+
+Signal:
+{text}
+
+Determine:
+1. "label": Overall sentiment — one of POSITIVE, NEGATIVE, NEUTRAL, MIXED
+   - POSITIVE: Customer expresses satisfaction, praise, or positive outcome
+   - NEGATIVE: Customer expresses frustration, complaint, or negative experience
+   - NEUTRAL: Factual statement, informational request, or no clear sentiment
+   - MIXED: Both positive and negative sentiments present
+2. "score": A float from -1.0 (most negative) to 1.0 (most positive)
+
+Respond with a JSON object only:
+{{"label": "...", "score": 0.0}}

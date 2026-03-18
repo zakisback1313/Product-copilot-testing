@@ -1,0 +1,4 @@
+sf_account_id,sf_account_name,jsd_customer_id,jsd_customer_name,match_type,confidence_score
+001EXAMPLE001,Acme Health Systems,JSD-ORG-001,Acme Health,DETERMINISTIC,1.0
+001EXAMPLE002,Bright Care Network,JSD-ORG-002,Bright Care,DETERMINISTIC,1.0
+001EXAMPLE003,Metro Regional Hospital,JSD-ORG-003,Metro Regional,INFERRED,0.85

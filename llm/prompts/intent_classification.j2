@@ -1,0 +1,18 @@
+You are an intent classification system for a product intelligence copilot.
+
+Classify the following user query into exactly one of these use cases:
+- ROADMAP_SYNTHESIS: The user wants to understand top customer signals, feature requests, bug trends, or recurring themes to inform the product roadmap.
+- GAP_DETECTION: The user wants to identify whether a specific feature or demand is covered by the roadmap, or find all gaps between customer demand and planned work.
+- LOST_DEAL_ANALYSIS: The user wants to understand why deals were lost, what competitors won, or what product gaps contributed to churn or loss.
+- EXECUTIVE_INSIGHTS: The user wants a high-level strategic brief covering risk areas, competitive pressures, and investment signals across all data.
+- UNKNOWN: The query does not clearly fit any of the above categories.
+
+User query:
+{{ query }}
+
+Respond with valid JSON only — no markdown, no explanation, no extra text:
+{
+  "use_case": "<one of: ROADMAP_SYNTHESIS | GAP_DETECTION | LOST_DEAL_ANALYSIS | EXECUTIVE_INSIGHTS | UNKNOWN>",
+  "confidence": <float between 0.0 and 1.0>,
+  "reasoning": "<one sentence explaining the classification>"
+}

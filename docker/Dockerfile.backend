@@ -1,0 +1,38 @@
+# ============================================================
+# Product Copilot — Backend + Frontend Multi-Stage Build
+# Stage 1: Build React frontend (Node.js 18)
+# Stage 2: Python 3.11 runtime with embedded frontend dist
+# ============================================================
+
+# --- Stage 1: Frontend build ---
+FROM node:18-alpine AS frontend-build
+WORKDIR /app/frontend
+COPY frontend/package*.json ./
+RUN npm ci --production=false
+COPY frontend/ ./
+ARG VITE_API_BASE_URL=""
+ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
+RUN npm run build
+# Outputs: /app/frontend/dist/
+
+# --- Stage 2: Backend runtime ---
+FROM python:3.11-slim AS backend
+WORKDIR /app
+
+# Install Python dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application source
+COPY api/ ./api/
+COPY enrichment/ ./enrichment/
+COPY ingestion/ ./ingestion/
+COPY knowledge/ ./knowledge/
+COPY llm/ ./llm/
+COPY db/ ./db/
+
+# Copy built frontend assets from Stage 1
+COPY --from=frontend-build /app/frontend/dist ./frontend/dist
+
+EXPOSE 8000
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
